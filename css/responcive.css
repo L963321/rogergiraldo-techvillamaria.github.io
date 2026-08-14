@@ -1,0 +1,797 @@
+/* =========================================================
+   PAPERBOX - DISEÑO RESPONSIVE
+   Archivo: responsive.css
+   ========================================================= */
+
+
+/* =========================================================
+   TABLETS
+   ========================================================= */
+
+@media screen and (max-width: 1024px) {
+
+    /* CONTENEDOR */
+
+    .contenedor {
+        width: 90%;
+    }
+
+
+    /* ================================
+       HEADER
+    ================================= */
+
+    .header .contenedor {
+        padding: 0 10px;
+    }
+
+    .menu {
+        gap: 15px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+
+    /* ================================
+       TITULOS
+    ================================= */
+
+    .titulo-seccion h2 {
+        font-size: 32px;
+    }
+
+
+    /* ================================
+       NOSOTROS
+    ================================= */
+
+    .contenido-nosotros {
+        gap: 35px;
+    }
+
+    .texto-nosotros h2 {
+        font-size: 32px;
+    }
+
+
+    /* ================================
+       PRODUCTOS
+    ================================= */
+
+    .grid-productos {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+
+    /* ================================
+       CATEGORIAS
+    ================================= */
+
+    .grid-categorias {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+
+    /* ================================
+       OFERTAS
+    ================================= */
+
+    .grid-ofertas {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+
+    /* ================================
+       GALERIA
+    ================================= */
+
+    .grid-galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    /* ================================
+       UBICACION
+    ================================= */
+
+    .contenido-ubicacion {
+        gap: 30px;
+    }
+
+
+    /* ================================
+       CONTACTO
+    ================================= */
+
+    .contenido-contacto {
+        gap: 30px;
+    }
+
+
+    /* ================================
+       FOOTER
+    ================================= */
+
+    .footer-contenido {
+        gap: 30px;
+    }
+
+}
+
+
+/* =========================================================
+   TABLETS PEQUEÑAS / CELULARES GRANDES
+   ========================================================= */
+
+@media screen and (max-width: 768px) {
+
+    /* ================================
+       GENERAL
+    ================================= */
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .contenedor {
+        width: 92%;
+    }
+
+
+    /* ================================
+       HEADER
+    ================================= */
+
+    .header {
+        position: relative;
+    }
+
+    .header .contenedor {
+        min-height: 70px;
+    }
+
+
+    /* LOGO */
+
+    .logo img {
+        max-width: 150px;
+    }
+
+
+    /* BOTON MENU */
+
+    .btn-menu {
+        display: block;
+        cursor: pointer;
+    }
+
+
+    /* MENU */
+
+    .menu {
+        position: absolute;
+
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+
+        display: none;
+        flex-direction: column;
+
+        gap: 0;
+
+        padding: 10px 0;
+
+        background-color: #ffffff;
+
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.10);
+
+        z-index: 1000;
+    }
+
+
+    .menu.activo {
+        display: flex;
+    }
+
+
+    .menu a {
+        width: 100%;
+
+        padding: 14px 25px;
+
+        text-align: center;
+    }
+
+
+    /* ================================
+       BANNER
+    ================================= */
+
+    .banner-pagina {
+        min-height: 260px;
+
+        padding: 70px 20px;
+    }
+
+
+    .banner-pagina h1 {
+        font-size: 38px;
+    }
+
+
+    .banner-pagina p {
+        font-size: 16px;
+    }
+
+
+    /* ================================
+       SECCIONES
+    ================================= */
+
+    .seccion {
+        padding: 60px 0;
+    }
+
+
+    .titulo-seccion {
+        margin-bottom: 35px;
+    }
+
+
+    .titulo-seccion h2 {
+        font-size: 30px;
+    }
+
+
+    .titulo-seccion p {
+        font-size: 15px;
+    }
+
+
+    /* ================================
+       NOSOTROS
+    ================================= */
+
+    .contenido-nosotros {
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+    }
+
+
+    .imagen-nosotros {
+        order: 1;
+    }
+
+
+    .texto-nosotros {
+        order: 2;
+    }
+
+
+    .texto-nosotros h2 {
+        font-size: 30px;
+    }
+
+
+    /* ================================
+       MISION Y VISION
+    ================================= */
+
+    .tarjetas-info {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+
+    /* ================================
+       VALORES
+    ================================= */
+
+    .grid-valores {
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 20px;
+    }
+
+
+    /* ================================
+       PRODUCTOS
+    ================================= */
+
+    .grid-productos {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+
+    .producto-info {
+        padding: 22px;
+    }
+
+
+    /* ================================
+       CATEGORIAS
+    ================================= */
+
+    .grid-categorias {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+
+    /* ================================
+       OFERTAS
+    ================================= */
+
+    .grid-ofertas {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+
+    /* ================================
+       GALERIA
+    ================================= */
+
+    .grid-galeria {
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 15px;
+    }
+
+
+    /* ================================
+       UBICACION
+    ================================= */
+
+    .contenido-ubicacion {
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+    }
+
+
+    .mapa iframe {
+        height: 350px;
+    }
+
+
+    /* ================================
+       CONTACTO
+    ================================= */
+
+    .contenido-contacto {
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+    }
+
+
+    /* ================================
+       FOOTER
+    ================================= */
+
+    .footer-contenido {
+        grid-template-columns: 1fr 1fr;
+
+        gap: 30px;
+    }
+
+}
+
+
+/* =========================================================
+   CELULARES
+   ========================================================= */
+
+@media screen and (max-width: 576px) {
+
+    /* ================================
+       GENERAL
+    ================================= */
+
+    .contenedor {
+        width: 90%;
+    }
+
+
+    /* ================================
+       HEADER
+    ================================= */
+
+    .header .contenedor {
+        min-height: 65px;
+    }
+
+
+    .logo img {
+        max-width: 135px;
+    }
+
+
+    .btn-menu {
+        font-size: 25px;
+    }
+
+
+    /* ================================
+       BANNER
+    ================================= */
+
+    .banner-pagina {
+        min-height: 220px;
+
+        padding: 55px 15px;
+    }
+
+
+    .banner-pagina h1 {
+        font-size: 32px;
+    }
+
+
+    .banner-pagina p {
+        font-size: 14px;
+    }
+
+
+    /* ================================
+       SECCIONES
+    ================================= */
+
+    .seccion {
+        padding: 50px 0;
+    }
+
+
+    .titulo-seccion {
+        margin-bottom: 30px;
+    }
+
+
+    .titulo-seccion h2 {
+        font-size: 27px;
+        line-height: 1.2;
+    }
+
+
+    .titulo-seccion p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+
+    .subtitulo {
+        font-size: 12px;
+    }
+
+
+    /* ================================
+       NOSOTROS
+    ================================= */
+
+    .texto-nosotros h2 {
+        font-size: 27px;
+    }
+
+
+    .texto-nosotros p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+
+    /* ================================
+       MISION Y VISION
+    ================================= */
+
+    .tarjeta-info {
+        padding: 25px 20px;
+    }
+
+
+    .tarjeta-info h3 {
+        font-size: 21px;
+    }
+
+
+    .tarjeta-info p {
+        font-size: 14px;
+    }
+
+
+    /* ================================
+       VALORES
+    ================================= */
+
+    .grid-valores {
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+    }
+
+
+    .valor {
+        padding: 22px;
+    }
+
+
+    /* ================================
+       PRODUCTOS
+    ================================= */
+
+    .producto {
+        width: 100%;
+    }
+
+
+    .producto-info {
+        padding: 20px;
+    }
+
+
+    .producto-info h3 {
+        font-size: 21px;
+    }
+
+
+    .producto-info p {
+        font-size: 14px;
+    }
+
+
+    /* ================================
+       CATEGORIAS
+    ================================= */
+
+    .categoria-contenido {
+        padding: 20px;
+    }
+
+
+    .categoria-contenido h3 {
+        font-size: 21px;
+    }
+
+
+    .categoria-contenido p {
+        font-size: 14px;
+    }
+
+
+    /* ================================
+       OFERTAS
+    ================================= */
+
+    .oferta-contenido {
+        padding: 20px;
+    }
+
+
+    .oferta-contenido h3 {
+        font-size: 21px;
+    }
+
+
+    .oferta-contenido p {
+        font-size: 14px;
+    }
+
+
+    /* ================================
+       GALERIA
+    ================================= */
+
+    .grid-galeria {
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+    }
+
+
+    .imagen-galeria {
+        width: 100%;
+    }
+
+
+    /* ================================
+       UBICACION
+    ================================= */
+
+    .dato-ubicacion {
+        gap: 15px;
+    }
+
+
+    .dato-ubicacion h3 {
+        font-size: 18px;
+    }
+
+
+    .dato-ubicacion p {
+        font-size: 14px;
+    }
+
+
+    .mapa iframe {
+        height: 300px;
+    }
+
+
+    /* ================================
+       CONTACTO
+    ================================= */
+
+    .informacion-contacto,
+    .formulario-contacto {
+        padding: 25px 20px;
+    }
+
+
+    .informacion-contacto h3,
+    .formulario-contacto h3 {
+        font-size: 22px;
+    }
+
+
+    .dato-contacto {
+        gap: 12px;
+    }
+
+
+    .campo label {
+        font-size: 14px;
+    }
+
+
+    .campo input,
+    .campo textarea {
+        font-size: 14px;
+    }
+
+
+    /* ================================
+       BOTONES
+    ================================= */
+
+    .btn {
+        width: 100%;
+
+        text-align: center;
+    }
+
+
+    /* ================================
+       FOOTER
+    ================================= */
+
+    .footer-contenido {
+        grid-template-columns: 1fr;
+
+        text-align: center;
+
+        gap: 35px;
+    }
+
+
+    .footer-logo img {
+        margin: 0 auto;
+    }
+
+
+    .footer-enlaces {
+        align-items: center;
+    }
+
+
+    .footer-contacto {
+        text-align: center;
+    }
+
+
+    .footer-bottom p {
+        font-size: 12px;
+
+        line-height: 1.6;
+    }
+
+}
+
+
+/* =========================================================
+   CELULARES MUY PEQUEÑOS
+   ========================================================= */
+
+@media screen and (max-width: 375px) {
+
+    .contenedor {
+        width: 92%;
+    }
+
+
+    /* HEADER */
+
+    .logo img {
+        max-width: 120px;
+    }
+
+
+    /* BANNER */
+
+    .banner-pagina {
+        min-height: 200px;
+
+        padding: 45px 10px;
+    }
+
+
+    .banner-pagina h1 {
+        font-size: 28px;
+    }
+
+
+    .banner-pagina p {
+        font-size: 13px;
+    }
+
+
+    /* SECCIONES */
+
+    .seccion {
+        padding: 40px 0;
+    }
+
+
+    .titulo-seccion h2 {
+        font-size: 24px;
+    }
+
+
+    /* PRODUCTOS */
+
+    .producto-info {
+        padding: 18px;
+    }
+
+
+    /* CATEGORIAS */
+
+    .categoria-contenido {
+        padding: 18px;
+    }
+
+
+    /* OFERTAS */
+
+    .oferta-contenido {
+        padding: 18px;
+    }
+
+
+    /* MAPA */
+
+    .mapa iframe {
+        height: 260px;
+    }
+
+
+    /* CONTACTO */
+
+    .informacion-contacto,
+    .formulario-contacto {
+        padding: 20px 16px;
+    }
+
+}
